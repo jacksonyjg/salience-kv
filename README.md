@@ -1,7 +1,11 @@
 # SalienceKV: KV-Cache Compression and Generation Robustness
 
-Research code and experimental artifacts for the manuscript
-**"An Empirical Study of KV Cache Compression in Small Language Models: Signal Composition, Repetition Collapse, and Early-Position Retention."**
+Research code and experimental artifacts for the article
+**"An Empirical Study of KV Cache Compression in Small Language Models: Signal Composition, Repetition Collapse, and Early-Position Retention,"**
+published in *IEEE Access* (Early Access), DOI: [10.1109/ACCESS.2026.3754122](https://doi.org/10.1109/ACCESS.2026.3754122).
+
+> **Published article** — the article cites the [`v1.1.0`](https://github.com/jacksonyjg/salience-kv/releases/tag/v1.1.0) tag,
+> which is the repository state for the published version.
 
 > **Submission snapshot — [`v1.0.0`](https://github.com/jacksonyjg/salience-kv/releases/tag/v1.0.0) (2026-08-31)**
 > Tagged at commit [`2d2c482`](https://github.com/jacksonyjg/salience-kv/commit/2d2c4823267fdd474bc3d48fd2f680d9c5aeb255).
@@ -338,22 +342,23 @@ is applied around each timed region.
 
 ## Citation
 
-The manuscript is currently under review at IEEE Access. If you use this code, please cite:
+If you use this code, please cite:
 
 ```bibtex
-@unpublished{yi2026saliencekv,
-  title  = {An Empirical Study of KV Cache Compression in Small Language
-            Models: Signal Composition, Repetition Collapse, and
-            Early-Position Retention},
-  author = {Yi, Jaegyun and Chang, Joongho},
+@article{yi2026saliencekv,
+  title   = {An Empirical Study of KV Cache Compression in Small Language
+             Models: Signal Composition, Repetition Collapse, and
+             Early-Position Retention},
+  author  = {Yi, Jaegyun and Chang, Joongho},
+  journal = {IEEE Access},
+  volume  = {14},
   year    = {2026},
-  note    = {Under review at IEEE Access},
-  version = {v1.0.0},
-  url     = {https://github.com/jacksonyjg/salience-kv/releases/tag/v1.0.0}
+  doi     = {10.1109/ACCESS.2026.3754122},
+  note    = {Early Access}
 }
 ```
 
-The citation will be updated upon publication.
+Page numbers will be added when the final issue version is available.
 
 ## License
 
