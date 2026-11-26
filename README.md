@@ -2,7 +2,7 @@
 
 Research code and experimental artifacts for the article
 **"An Empirical Study of KV Cache Compression in Small Language Models: Signal Composition, Repetition Collapse, and Early-Position Retention,"**
-published in *IEEE Access* (Early Access), DOI: [10.1109/ACCESS.2026.3754122](https://doi.org/10.1109/ACCESS.2026.3754122).
+published in *IEEE Access*, vol. 14, pp. 181599–181618, 2026, DOI: [10.1109/ACCESS.2026.3754122](https://doi.org/10.1109/ACCESS.2026.3754122).
 
 > **Published article** — the article cites the [`v1.1.0`](https://github.com/jacksonyjg/salience-kv/releases/tag/v1.1.0) tag,
 > which is the repository state for the published version.
@@ -353,12 +353,10 @@ If you use this code, please cite:
   journal = {IEEE Access},
   volume  = {14},
   year    = {2026},
-  doi     = {10.1109/ACCESS.2026.3754122},
-  note    = {Early Access}
+  pages   = {181599--181618},
+  doi     = {10.1109/ACCESS.2026.3754122}
 }
 ```
-
-Page numbers will be added when the final issue version is available.
 
 ## License
 
